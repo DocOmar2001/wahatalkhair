@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>أرض زراعية للبيع — الواحات البحرية | واحات الخير</title>
+  <meta name="description" content="أرض زراعية للبيع في الواحات البحرية. ملوحة ٢٥٠ جزء في المليون، عمق ٢٥ متر، تربة رملية خصبة. سعر الفدان يبدأ من ٥٠,٠٠٠ جنيه مع تقسيط حكومي ٧ سنوات.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            cairo: ['Cairo', 'sans-serif'],
+          },
+        },
+      },
+    }
+  </script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="font-cairo">
+
+  <!-- ===== NAVBAR (SOLID) ===== -->
+  <nav class="navbar navbar-solid" id="mainNav">
+    <div class="max-w-7xl mx-auto px-4 flex items-center justify-between">
+      <a href="index.html" class="nav-logo">
+        <span class="text-2xl">🌿</span>
+        <span>واحات الخير</span>
+      </a>
+      <div class="hidden md:flex items-center gap-2 desktop-nav">
+        <a href="index.html" class="nav-link">الرئيسية</a>
+        <a href="listings.html" class="nav-link">استكشف الأراضي</a>
+        <a href="land-detail.html" class="nav-link" style="background:rgba(16,185,129,0.1);color:#047857;">تفاصيل الأرض</a>
+        <a href="https://wa.me/201033195330" target="_blank" class="whatsapp-btn whatsapp-btn-sm mr-2">
+          <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          تواصل عبر واتساب
+        </a>
+      </div>
+      <button id="menuToggle" class="md:hidden text-emerald-800 text-2xl bg-transparent border-none cursor-pointer p-2">
+        <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ===== MOBILE MENU ===== -->
+  <div id="mobileMenu" class="mobile-menu">
+    <button id="menuClose" class="absolute top-6 left-6 text-white text-3xl bg-transparent border-none cursor-pointer">✕</button>
+    <a href="index.html" class="nav-link text-xl">الرئيسية</a>
+    <a href="listings.html" class="nav-link text-xl">استكشف الأراضي</a>
+    <a href="land-detail.html" class="nav-link text-xl">تفاصيل الأرض</a>
+    <a href="https://wa.me/201033195330" target="_blank" class="whatsapp-btn mt-4">
+      <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+      تواصل عبر واتساب
+    </a>
+  </div>
+
+  <!-- ===== MEDIA GALLERY CAROUSEL ===== -->
+  <section class="pt-20" id="detailCarousel">
+    <div class="relative overflow-hidden">
+      <div class="carousel-track">
+        <div class="carousel-slide"><img src="./landpics/3.jpeg" class="w-full h-[350px] md:h-[500px] object-cover" alt="أرض زراعية - منظر ١"></div>
+        <div class="carousel-slide"><img src="./landpics/5.jpeg" class="w-full h-[350px] md:h-[500px] object-cover" alt="أرض زراعية - منظر ٢"></div>
+        <div class="carousel-slide"><img src="./landpics/7.jpeg" class="w-full h-[350px] md:h-[500px] object-cover" alt="أرض زراعية - منظر ٣"></div>
+        <div class="carousel-slide"><img src="./landpics/8.jpeg" class="w-full h-[350px] md:h-[500px] object-cover" alt="أرض زراعية - منظر ٤"></div>
+        <div class="carousel-slide"><img src="./landpics/10.jpeg" class="w-full h-[350px] md:h-[500px] object-cover" alt="أرض زراعية - منظر ٥"></div>
+        <div class="carousel-slide"><img src="./landpics/14.jpeg" class="w-full h-[350px] md:h-[500px] object-cover" alt="أرض زراعية - منظر ٦"></div>
+        <div class="carousel-slide"><img src="./landpics/16.jpeg" class="w-full h-[350px] md:h-[500px] object-cover" alt="أرض زراعية - منظر ٧"></div>
+        <div class="carousel-slide"><img src="./landpics/20.jpeg" class="w-full h-[350px] md:h-[500px] object-cover" alt="أرض زراعية - منظر ٨"></div>
+      </div>
+      <!-- Nav Arrows -->
+      <button class="carousel-prev carousel-nav-btn absolute top-1/2 right-4 -translate-y-1/2 z-10">→</button>
+      <button class="carousel-next carousel-nav-btn absolute top-1/2 left-4 -translate-y-1/2 z-10">←</button>
+      <!-- Gradient overlay for dots -->
+      <div class="absolute bottom-0 left-0 right-0 h-20 bg-gradient-to-t from-black/40 to-transparent pointer-events-none"></div>
+      <!-- Dots -->
+      <div class="carousel-dots absolute bottom-4 left-1/2 -translate-x-1/2 flex gap-2 z-10"></div>
+    </div>
+  </section>
+
+  <!-- ===== BREADCRUMB ===== -->
+  <div class="py-4 px-4 bg-white border-b border-stone-100">
+    <div class="max-w-7xl mx-auto flex items-center gap-2 text-sm text-stone-400">
+      <a href="index.html" class="hover:text-emerald-600 transition-colors">الرئيسية</a>
+      <span>/</span>
+      <a href="listings.html" class="hover:text-emerald-600 transition-colors">استكشف الأراضي</a>
+      <span>/</span>
+      <span id="breadcrumbCurrent" class="text-emerald-700 font-semibold">تفاصيل الأرض</span>
+    </div>
+  </div>
+
+  <!-- ===== MAIN CONTENT ===== -->
+  <section class="py-8 px-4">
+    <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-3 gap-8">
+
+      <!-- LEFT COLUMN (2/3) -->
+      <div class="lg:col-span-2 space-y-8">
+
+        <!-- Title & Overview -->
+        <div class="fade-up">
+          <h1 id="detailTitle" class="text-2xl md:text-3xl font-black text-emerald-900 mb-3">أرض زراعية للبيع — الواحات البحرية</h1>
+          <p class="text-stone-500 flex items-center gap-1 mb-4">📍 الواحات البحرية، محافظة الجيزة، مصر</p>
+          <div id="detailBadges" class="flex flex-wrap gap-2 mb-5">
+            <span class="spec-badge">🏜️ أرض بيضاء</span>
+            <span class="spec-badge">💧 أرض + بئر</span>
+            <span class="spec-badge">🌴 مزارع نخيل</span>
+            <span class="spec-badge">🌊 غمر</span>
+            <span class="spec-badge">💧 تنقيط</span>
+          </div>
+          <div class="bg-gradient-to-l from-emerald-700 to-emerald-600 rounded-xl p-5 text-white">
+            <div class="flex items-baseline gap-2 mb-1">
+              <span id="detailPriceBig" class="text-3xl font-black">٥٠,٠٠٠</span>
+              <span class="text-lg font-bold">ج.م / للفدان</span>
+            </div>
+            <p id="detailPriceSub" class="text-emerald-100 text-sm">الفدان = ٤,٢٠٠ متر مربع — يبدأ من</p>
+          </div>
+        </div>
+
+        <!-- Technical Specs with Tabs -->
+        <div class="bg-white rounded-2xl shadow-md border border-stone-100 p-6 fade-up">
+          <h2 class="text-xl font-bold text-emerald-900 mb-5">المواصفات الفنية</h2>
+          <div class="flex flex-wrap gap-2 mb-6">
+            <button class="tab-btn active" data-tab="tab-water">💧 الموارد المائية والتربة</button>
+            <button class="tab-btn" data-tab="tab-infra">⚡ الطاقة والبنية التحتية</button>
+            <button class="tab-btn" data-tab="tab-production">🌾 الإنتاج والري</button>
+          </div>
+
+          <!-- Tab 1: Water & Soil -->
+          <div id="tab-water" class="tab-content active">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div class="bg-blue-50 rounded-xl p-4 border border-blue-100">
+                <div class="text-2xl mb-2">💧</div>
+                <p class="text-xs text-stone-400 font-semibold mb-1">ملوحة المياه</p>
+                <p class="text-lg font-bold text-emerald-900">٢٥٠ جزء في المليون</p>
+              </div>
+              <div class="bg-blue-50 rounded-xl p-4 border border-blue-100">
+                <div class="text-2xl mb-2">🔽</div>
+                <p class="text-xs text-stone-400 font-semibold mb-1">عمق المياه</p>
+                <p id="specWater" class="text-lg font-bold text-emerald-900">٢٥ متر</p>
+              </div>
+              <div class="bg-green-50 rounded-xl p-4 border border-green-100">
+                <div class="text-2xl mb-2">🌱</div>
+                <p class="text-xs text-stone-400 font-semibold mb-1">التربة</p>
+                <p id="specSoil" class="text-lg font-bold text-emerald-900">مستوية بنسبة ٩٠٪</p>
+                <p class="text-sm text-stone-500 mt-1">تربة رملية خصبة</p>
+              </div>
+              <div class="bg-green-50 rounded-xl p-4 border border-green-100">
+                <div class="text-2xl mb-2">✅</div>
+                <p class="text-xs text-stone-400 font-semibold mb-1">البئر والمضخة</p>
+                <p id="specPump" class="text-lg font-bold text-emerald-900">غاطس ٥٠ حصان جاهز للتشغيل</p>
+                <p class="text-sm text-stone-500 mt-1">أنظمة متكاملة حسب الطلب</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tab 2: Infrastructure -->
+          <div id="tab-infra" class="tab-content">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div class="bg-amber-50 rounded-xl p-4 border border-amber-100">
+                <div class="text-2xl mb-2">☀️</div>
+                <p class="text-xs text-stone-400 font-semibold mb-1">الطاقة</p>
+                <p class="text-lg font-bold text-emerald-900">طاقة شمسية</p>
+                <p class="text-sm text-stone-500 mt-1">نظيفة ومتجددة</p>
+              </div>
+              <div class="bg-amber-50 rounded-xl p-4 border border-amber-100">
+                <div class="text-2xl mb-2">🛣️</div>
+                <p class="text-xs text-stone-400 font-semibold mb-1">الموقع</p>
+                <p class="text-lg font-bold text-emerald-900">٨ كم عن الطريق السريع</p>
+                <p class="text-sm text-stone-500 mt-1">عبر مدق ترابي ممهد</p>
+              </div>
+              <div class="bg-stone-50 rounded-xl p-4 border border-stone-200">
+                <div class="text-2xl mb-2">📐</div>
+                <p class="text-xs text-stone-400 font-semibold mb-1">المساحات</p>
+                <p class="text-lg font-bold text-emerald-900">حسب الطلب</p>
+                <p class="text-sm text-stone-500 mt-1">مساحات متنوعة متوفرة</p>
+              </div>
+              <div class="bg-stone-50 rounded-xl p-4 border border-stone-200">
+                <div class="text-2xl mb-2">📄</div>
+                <p class="text-xs text-stone-400 font-semibold mb-1">العقود</p>
+                <p class="text-lg font-bold text-emerald-900">عقد تمليك رسمي</p>
+                <p class="text-sm text-stone-500 mt-1">متاح لجميع الجنسيات</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tab 3: Production & Irrigation -->
+          <div id="tab-production" class="tab-content">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div class="bg-emerald-50 rounded-xl p-4 border border-emerald-100">
+                <div class="text-2xl mb-2">💪</div>
+                <p class="text-xs text-stone-400 font-semibold mb-1">البئر</p>
+                <p class="text-lg font-bold text-emerald-900">غاطس ٥٠ حصان</p>
+              </div>
+              <div class="bg-blue-50 rounded-xl p-4 border border-blue-100">
+                <div class="text-2xl mb-2">🌊</div>
+                <p class="text-xs text-stone-400 font-semibold mb-1">سعة الغمر</p>
+                <p class="text-lg font-bold text-emerald-900">يخدم ٤٠ فدان غمر</p>
+              </div>
+              <div class="bg-blue-50 rounded-xl p-4 border border-blue-100">
+                <div class="text-2xl mb-2">💧</div>
+                <p class="text-xs text-stone-400 font-semibold mb-1">سعة التنقيط</p>
+                <p class="text-lg font-bold text-emerald-900">٨٠-١٠٠ فدان شبكات تنقيط</p>
+              </div>
+              <div class="bg-green-50 rounded-xl p-4 border border-green-100">
+                <div class="text-2xl mb-2">🌴</div>
+                <p class="text-xs text-stone-400 font-semibold mb-1">النخيل</p>
+                <p class="text-lg font-bold text-emerald-900">صعيدي، مجدول، بارحي</p>
+                <p class="text-sm text-stone-500 mt-1">كل الأنواع متوفرة</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Legal & Trust -->
+        <div class="bg-white rounded-2xl shadow-md border border-stone-100 p-6 fade-up">
+          <h2 class="text-xl font-bold text-emerald-900 mb-4">العقود والضمانات القانونية</h2>
+          <p class="text-stone-600 text-sm leading-relaxed mb-5">نوفر عقود تمليك رسمية معتمدة من الجهات الحكومية مع تسهيلات سداد مريحة. جميع الأراضي مسجلة رسمياً ومتاحة لجميع الجنسيات.</p>
+          <div class="space-y-3 mb-5">
+            <div class="trust-badge">
+              <span class="text-2xl">📄</span>
+              <div>
+                <p class="font-bold text-emerald-900 text-sm">عقد تمليك رسمي</p>
+                <p class="text-xs text-stone-500">معتمد من الجهات الحكومية المختصة</p>
+              </div>
+            </div>
+            <div class="trust-badge">
+              <span class="text-2xl">💰</span>
+              <div>
+                <p class="font-bold text-emerald-900 text-sm">تقسيط مع الحكومة ٧ سنوات</p>
+                <p class="text-xs text-stone-500">أقساط مريحة على ٧ سنوات كاملة</p>
+              </div>
+            </div>
+            <div class="trust-badge">
+              <span class="text-2xl">🌍</span>
+              <div>
+                <p class="font-bold text-emerald-900 text-sm">متاح لجميع الجنسيات</p>
+                <p class="text-xs text-stone-500">عرب وأجانب — بدون قيود</p>
+              </div>
+            </div>
+          </div>
+          <button data-open-contract class="inline-flex items-center gap-2 border-2 border-emerald-600 text-emerald-700 px-6 py-3 rounded-xl font-bold text-sm hover:bg-emerald-50 transition-all cursor-pointer bg-transparent">
+            📋 عرض نموذج العقد
+          </button>
+        </div>
+
+        <!-- Investor Services -->
+        <div class="fade-up">
+          <h2 class="text-xl font-bold text-emerald-900 mb-4">خدمات المستثمرين</h2>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div class="bg-white rounded-2xl shadow-md border border-stone-100 p-6 hover:shadow-lg transition-shadow">
+              <div class="text-3xl mb-3">🚜</div>
+              <h3 class="text-lg font-bold text-emerald-900 mb-2">إدارة متكاملة للمزارع</h3>
+              <p class="text-sm text-stone-500 leading-relaxed">نوفر فريق متخصص لإدارة مزرعتك بالكامل من الزراعة والري حتى الحصاد والتسويق، مع تقارير دورية للمستثمر.</p>
+            </div>
+            <div class="bg-white rounded-2xl shadow-md border border-stone-100 p-6 hover:shadow-lg transition-shadow">
+              <div class="text-3xl mb-3">📊</div>
+              <h3 class="text-lg font-bold text-emerald-900 mb-2">دراسة جدوى معتمدة</h3>
+              <p class="text-sm text-stone-500 leading-relaxed">نقدم دراسات جدوى اقتصادية شاملة ومعتمدة لمشروعك الزراعي تشمل التكاليف والعوائد المتوقعة وفترة الاسترداد.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- RIGHT COLUMN (Sticky Sidebar) -->
+      <div class="space-y-6">
+        <div class="lg:sticky lg:top-28 space-y-6">
+
+          <!-- Price Card -->
+          <div class="gradient-border fade-up">
+            <div class="gradient-border-inner">
+              <div class="text-center mb-4">
+                <p class="text-sm text-stone-400 font-semibold mb-1">سعر الفدان يبدأ من</p>
+                <p id="sidebarPrice" class="text-3xl font-black text-emerald-900">٥٠,٠٠٠ <span class="text-lg font-bold">ج.م</span></p>
+                <p class="text-xs text-stone-400 mt-1">الفدان = ٤,٢٠٠ متر مربع</p>
+              </div>
+              <div class="space-y-2 mb-5 text-sm">
+                <div class="flex justify-between py-2 border-b border-stone-100">
+                  <span class="text-stone-500">مساحة الأرض</span>
+                  <span id="sidebarArea" class="font-bold text-emerald-800">٥ فدان</span>
+                </div>
+                <div class="flex justify-between py-2 border-b border-stone-100">
+                  <span class="text-stone-500">إجمالي الاستثمار</span>
+                  <span id="sidebarTotal" class="font-bold text-emerald-800">٢٥٠,٠٠٠ ج.م</span>
+                </div>
+                <div class="flex justify-between py-2 border-b border-stone-100">
+                  <span class="text-stone-500">نوع الأرض</span>
+                  <span id="sidebarSoil" class="font-bold text-emerald-800">أرض بيضاء</span>
+                </div>
+                <div class="flex justify-between py-2 border-b border-stone-100">
+                  <span class="text-stone-500">طريقة الري</span>
+                  <span id="sidebarIrrigation" class="font-bold text-emerald-800">ري غمر</span>
+                </div>
+                <div class="flex justify-between py-2">
+                  <span class="text-stone-500">التقسيط</span>
+                  <span class="font-bold text-emerald-800">٧ سنوات حكومي</span>
+                </div>
+              </div>
+              <a href="https://wa.me/201033195330" target="_blank" class="whatsapp-btn w-full text-center">
+                <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                استفسر الآن عبر واتساب
+              </a>
+              <p class="text-center text-xs text-stone-400 mt-3">واتساب فقط — 00201033195330</p>
+            </div>
+          </div>
+
+          <!-- Quick Facts Card -->
+          <div class="bg-white rounded-2xl shadow-md border border-stone-100 p-5 fade-up">
+            <h3 class="font-bold text-emerald-900 text-sm mb-4">حقائق سريعة</h3>
+            <div class="grid grid-cols-2 gap-3 mb-4">
+              <div class="text-center bg-emerald-50 rounded-lg p-3">
+                <p class="text-xl font-black text-emerald-700">٢٥٠</p>
+                <p class="text-xs text-stone-500">ppm ملوحة</p>
+              </div>
+              <div class="text-center bg-blue-50 rounded-lg p-3">
+                <p class="text-xl font-black text-blue-700">٢٥</p>
+                <p class="text-xs text-stone-500">متر عمق</p>
+              </div>
+              <div class="text-center bg-amber-50 rounded-lg p-3">
+                <p class="text-xl font-black text-amber-700">٥٠</p>
+                <p class="text-xs text-stone-500">حصان غاطس</p>
+              </div>
+              <div class="text-center bg-green-50 rounded-lg p-3">
+                <p class="text-xl font-black text-green-700">٩٠٪</p>
+                <p class="text-xs text-stone-500">مستوية</p>
+              </div>
+            </div>
+            <a href="https://maps.app.goo.gl/iTcPvqki38fBYKV29?g_st=aw" target="_blank" class="flex items-center gap-2 text-sm text-emerald-700 font-bold hover:text-emerald-900 transition-colors">
+              🗺️ عرض الموقع على خرائط جوجل ←
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== WHATSAPP CONVERSION BLOCK ===== -->
+  <section class="py-16 md:py-24 px-4 bg-gradient-to-br from-emerald-900 to-emerald-800 mt-8">
+    <div class="max-w-3xl mx-auto text-center">
+      <h2 class="text-3xl md:text-4xl font-black text-white mb-4 fade-up">احصل على دراسة جدوى مجانية</h2>
+      <p class="text-emerald-200 text-lg mb-8 fade-up leading-relaxed">تواصل معنا الآن عبر واتساب واحصل على استشارة مجانية ودراسة جدوى معتمدة لمشروعك الزراعي في الواحات البحرية</p>
+      <a href="https://wa.me/201033195330" target="_blank" class="whatsapp-btn text-lg px-10 py-4 fade-up">
+        <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+        اطلب دراسة جدوى الآن
+      </a>
+      <div class="flex flex-wrap justify-center gap-8 mt-10 fade-up">
+        <div class="text-center">
+          <div class="text-2xl mb-1">🎯</div>
+          <p class="text-emerald-200 text-sm">استشارة مجانية</p>
+        </div>
+        <div class="text-center">
+          <div class="text-2xl mb-1">⚡</div>
+          <p class="text-emerald-200 text-sm">رد سريع</p>
+        </div>
+        <div class="text-center">
+          <div class="text-2xl mb-1">🏆</div>
+          <p class="text-emerald-200 text-sm">خبرة +١٠ سنوات</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTRACT MODAL ===== -->
+  <div id="contractModal" class="modal-overlay">
+    <div class="modal-content">
+      <button class="modal-close">✕</button>
+      <img src="./contract.jpeg" class="w-full h-auto rounded-lg" alt="نموذج العقد">
+    </div>
+  </div>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="bg-emerald-950 text-white py-12 px-4">
+    <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-10">
+      <div>
+        <div class="flex items-center gap-2 mb-4">
+          <span class="text-2xl">🌿</span>
+          <span class="text-xl font-bold">واحات الخير</span>
+        </div>
+        <p class="text-emerald-300 text-sm leading-relaxed">وكالتك الموثوقة للاستثمار الزراعي في الواحات البحرية. نقدم أراضٍ زراعية خصبة بعقود رسمية وتسهيلات حكومية.</p>
+      </div>
+      <div>
+        <h4 class="font-bold text-lg mb-4">روابط سريعة</h4>
+        <ul class="space-y-2">
+          <li><a href="index.html" class="text-emerald-300 hover:text-white transition-colors text-sm">الرئيسية</a></li>
+          <li><a href="listings.html" class="text-emerald-300 hover:text-white transition-colors text-sm">استكشف الأراضي</a></li>
+          <li><a href="land-detail.html" class="text-emerald-300 hover:text-white transition-colors text-sm">تفاصيل الأرض</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="font-bold text-lg mb-4">تواصل معنا</h4>
+        <div class="space-y-3">
+          <p class="text-emerald-300 text-sm flex items-center gap-2">📍 الواحات البحرية، مصر</p>
+          <p class="text-emerald-300 text-sm flex items-center gap-2">📞 00201033195330</p>
+          <p class="text-emerald-300 text-sm flex items-center gap-2">💬 واتساب فقط</p>
+          <a href="https://maps.app.goo.gl/iTcPvqki38fBYKV29?g_st=aw" target="_blank" class="text-emerald-300 hover:text-white text-sm flex items-center gap-2 transition-colors">🗺️ عرض الموقع على الخريطة</a>
+        </div>
+      </div>
+    </div>
+    <div class="max-w-7xl mx-auto mt-10 pt-6 border-t border-emerald-800 text-center">
+      <p class="text-emerald-400 text-sm">© ٢٠٢٦ واحات الخير — جميع الحقوق محفوظة</p>
+    </div>
+  </footer>
+
+  <!-- ===== FLOATING CTA ===== -->
+  <div class="floating-cta">
+    <div class="pulse-dot"></div>
+    <span class="text-white font-semibold text-sm hidden sm:inline">تواصل معنا عبر واتساب</span>
+    <a href="https://wa.me/201033195330" target="_blank" class="whatsapp-btn whatsapp-btn-sm">
+      <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+      واتساب الآن
+    </a>
+  </div>
+
+  <script src="main.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      initCarousel('detailCarousel', { interval: 3500 });
+    });
+  </script>
+</body>
+</html>
